@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind</title>
+    <!-- Tailwind script -->
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    
+     <div class="bg-[url(./images/bg.jpeg)] min-h-screen px-20 py-5">
+        <!-- Navbar -->
+         <nav class="flex items-center justify-between">
+        <!-- logo -->
+         <img class="w-40 cursor-pointer" src="./images/logo-preview.png" alt="logo">
+         <!-- links -->
+          <ul class="text-white flex gap-10">
+            <li><a href="">Home</a></li>
+            <li><a href="">About</a></li>
+            <li><a href="">Features</a></li>
+            <li><a href="">Contact</a></li>
+          </ul>
+          <!-- cart logo -->
+           <img class="w-10 cursor-pointer"src="./images/cart.png" alt="cart-image">
+     </nav>
+
+    <!-- landing section -->
+     <div class="lg:grid grid-cols-2 text-white my-20 items-center">
+        <!-- content part -->
+         <div>
+            <h1 class="text-6xl font-bold leading-20 mb-10">Groceries <br>
+                Delivery in 15 mins</h1>
+            <p class="mb-10">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut, omnis natus. Quas voluptate labore voluptatibus provident doloremque nulla mollitia soluta non necessitatibus. Rerum, velit quasi. Amet magnam ipsam porro neque.
+            Recusandae quibusdam commodi earum consectetur omnis? Consequuntur, sint. Cupiditate nesciunt voluptatem veniam modi tenetur blanditiis tempore quia iste officia amet, beatae ipsam porro sequi repellat adipisci impedit consectetur veritatis maiores.</p>
+            <!-- button group -->
+             <div>
+                <a class="bg-yellow-600 py-2 px-5 rounded-3xl mr-10 border border-yellow-500 hover:bg-transparent"href="">Order now</a>
+                <a href="">Download App &darr;</a>
+             </div>
+         </div>
+         <!-- images -->
+          <img src="./images/image-grocery.png" alt="grocery">
+     </div>
+
+
+    <!-- cards -->
+     <div class="text-white text-5xl text-center my-20 font-semibold">
+        <!-- Heading -->
+        <h1>Popular Groceries</h1>
+        <div class="lg:grid grid-cols-3 gap-20 my-20">
+            <!-- card 1 -->
+             <div class="border m-5 rounded bg-white transition-transform duration-900 hover:translate-y-10">
+                <!-- image -->
+            <img src="./images/g1.jpg" alt="">
+              <!-- heading -->
+               <h3 class="text-black text-2xl font-bold">Grocery 1</h3>
+             </div>
+
+             <!-- card 2 -->
+              <div class="border m-5rounded bg-white transition-transform duration-900 hover:-translate-y-10">
+                <!-- image -->
+            <img src="./images/g1.jpg" alt="">
+              <!-- heading -->
+               <h3 class="text-black text-2xl font-bold">Grocery 2</h3>
+             </div>
+             <!-- card 3 -->
+              <div class="border m-5 rounded bg-white transition-transform duration-900 hover:translate-y-10">
+                <!-- image -->
+            <img src="./images/g1.jpg" alt="">
+              <!-- heading -->
+               <h3 class="text-black text-2xl font-bold ">Grocery 3</h3>
+             </div>
+             
+        </div>
+     </div>
+     
+     <!-- contact us -->
+      <div class="lg:grid text-white my-20 mx-5 grid-cols-4" >
+        <div class="col-span-1">
+           <h2 class="2xl font-semibold">Contact Us</h2>
+           <p class="my-3">info@grocerystore.com</p>
+           <p>9867452184</p>
+        </div>
+        <div class="col-span-2"></div>
+        <div class="col-span-1">
+          <h2 class="2xl font-semibold">SUBSCRIBE TO OUR MAIL</h2>
+          <div class="my-5">
+          <input class="border p-2 mr-2"placeholder="Email" type="text">
+          <button class="bg-yellow-500 p-2 rounded-2xl">Join</button>
+          </div>
+        </div>
+      </div>
+      <!-- footer -->
+       <footer class="text-white text-center p-2">
+        All Rights Reserved
+       </footer>
+
+    </div>
+</body>
+</html>
